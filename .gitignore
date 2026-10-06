@@ -1,7 +1,10 @@
+__pycache__
 old/
+LL2.0/
+lindblad_active_learning_old/
 pinn_plot.py
 *.npy
 *.pt
 results
 results_dl
-data/*
+data
