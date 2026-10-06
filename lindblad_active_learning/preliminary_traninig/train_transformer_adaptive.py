@@ -9,7 +9,7 @@ Train the 80-setting Transformer on the DEPLOYMENT distribution:
   50% closed-loop adaptive:
       Bayesian warmup -> theta_hat -> accumulated local Fisher -> new shots -> ...
 
-Loss:
+Loss:lind
     L = L_supervised + lambda_phys * L_binomial_physics
 
 The physics loss uses differentiable Lindblad propagation at theta_hat and the

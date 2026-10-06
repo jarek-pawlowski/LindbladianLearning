@@ -25,7 +25,7 @@ from pathlib import Path
 import matplotlib.pyplot as plt
 import torch
 
-import lindblad_active_learning.train_transformer_adaptive as core
+import lindblad_active_learning.preliminary_traninig.train_transformer_adaptive as core
 
 
 PARAM_NAMES = ["T1 q1", "T1 q2", "Tphi q1", "Tphi q2", "tau corr"]
